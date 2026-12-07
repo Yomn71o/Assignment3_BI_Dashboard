@@ -7,7 +7,7 @@ An interactive executive dashboard built with Streamlit and Plotly. It analyses 
 
 ## 🔗 Live Demo
 
-**Streamlit Cloud URL:** `https://<your-app-name>.streamlit.app` ← *replace after deployment*
+**Streamlit Cloud URL:** https://coffee-shop-bi-yomna.streamlit.app/
 
 ## 📸 Screenshots
 
